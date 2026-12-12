@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Li-Yun Wang"
+title                    : "Ph.D"
 title_separator          : "-"
 name                     : &name "Li-Yun Wang"
-description              : &description "Ph.D Student at Portland State University"
+description              : &description "Machine Learning Enginer @ Tiposi"
 url                      : https://LiYunJamesPhD.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "LiYunJamesPhD.github.io"
