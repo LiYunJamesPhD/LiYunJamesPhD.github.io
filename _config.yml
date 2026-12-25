@@ -85,7 +85,7 @@ analytics:
 # Site Author
 author:
   name             : "Li-Yun (James) Wang, PhD"
-  avatar           : # add a photo to /images/ and put its file name here, e.g. "profile.jpg"
+  avatar           : "profile.jpg"
   bio              : "Machine Learning Engineer at Tiposi"
   location         : "Milpitas, California"
   employer         :
