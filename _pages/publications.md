@@ -1,16 +1,17 @@
 ---
 layout: archive
 title: "Publications"
+excerpt: "Papers by Li-Yun (James) Wang on computer vision, model compression, image restoration, adversarial robustness and video systems."
 permalink: /publications/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+Research papers in computer vision and machine learning, newest first. Citation counts are on [Google Scholar]({{ site.author.googlescholar }}).
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
+{% assign by_year = site.publications | sort: "date" | reverse | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% for y in by_year %}
+<section class="pubs">
+<h2 class="pubs__year">{{ y.name }}</h2>
+{% for post in y.items %}{% include publication-item.html post=post %}{% endfor %}
+</section>
 {% endfor %}

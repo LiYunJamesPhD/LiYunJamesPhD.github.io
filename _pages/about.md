@@ -1,28 +1,41 @@
 ---
+layout: archive
 permalink: /
-title: "About"
-excerpt: "About me"
+title: "Machine learning for medical imaging and computer vision"
+excerpt: "Li-Yun (James) Wang, PhD, is a machine learning engineer at Tiposi working on medical imaging, computer vision and multimodal learning."
 author_profile: true
-redirect_from: 
+classes: home
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Hello, my name is Li-Yun (James) Wang. I am a Ph.D. candidate in Computer Science at Portland State University (PSU). Before joining the Ph.D. program at PSU, I was supervised by Dr. Liang-Hua Chen and received my master's degree from Fu Jen Catholic University, New Taipei, Taiwan, from 2010 to 2012. Since I was pursuing my M.S. degree, I passionate about computer vision problems such as object recognition, object detection, and image and video processing problems by leveraging image processing, computer vision, and machine learning techniques. During my Ph.D. journey, my research interest includes Computer Vision (CV) and Multimedia Computing (MC). Specifically, I would like to utilize machine learning and deep learning techniques to solve research problems in CV and MC. Specifically, I am passionate about the following research topics: **Applications of Generative Adversarial Networks (GANs)**, **Neural Network Model Compression**, and **Self-Supervised/Semi-Supervised Learning**. As a Ph.D. student, it is my pleasure to have an opportunity to be able to work on cool projects with [Dr. John Lipor](http://web.cecs.pdx.edu/~lipor/), [Dr. Aniket Anand Deshmukh](https://aniketde.github.io/), and [Dr. Anthony Rhodes](http://web.pdx.edu/~arhodes/). The current projects I am working on are as follows: <br/>
+I’m a machine learning engineer at **Tiposi**, where I build deep learning models that detect stroke from time-series signals and reconstruct brain images from microwave measurements.
+{: .lead}
 
-**Research Projects**: <br/>
-**(1) Class Specialization Knowledge Distillation:**
-- Research and develop to make compact models for certain classification tasks
+I earned my PhD in Computer Science from Portland State University in 2024. My [doctoral research](/publication/2024-dissertation) produced a portable computer vision tool for rapidly prototyping vision-based software. Along the way I interned at Apple, HP and Samsung Research America, working on video coding, camera-based heart rate monitoring and large-scale audio data pipelines.
 
-**(2) Semi-Supervised Learning for Open-world Lifelong Learning/Classification Tasks:**
-- Research and develop semi-supervised learning approches.
+My interests are generative models (GANs and diffusion models), efficient deep networks through pruning, quantization and distillation, and multimodal learning. I welcome conversations about industry collaborations, research opportunities and AI engineering roles in computer vision and multimodal machine learning.
 
-**Completed Projects**: <br/>
-**(1) Adversarial Deep Learning:**
-- Research and develop new adversarial defense approaches to increase the robustness of Deep Convolutional Neural Networks.
+## Current work
 
-**(2) Video as Text: A New Paradigm for Video Processing:**
-- Research and develop a novel content-based video processing software tool.
+- **Stroke detection.** A transformer-based network that reaches over 85% recall with a false alarm rate below 20% on highly imbalanced clinical data.
+- **Microwave-to-MRI synthesis.** A two-stage generative framework that improves PSNR by 5–6 dB over baselines.
+- **3D brain mask generation.** A model that recovers 3D brain masks from time-series signals with 94% Dice and 89% IoU.
 
-**(3) Image Deblurring via Generative Adversarial Networks:**
-- Research and develop new image deblurring approaches by GAN-based techniques.
+## Selected publications
+
+{% assign selected = site.publications | where: "selected", true | sort: "date" | reverse %}
+<div class="pubs">
+{% for post in selected %}{% include publication-item.html post=post %}{% endfor %}
+</div>
+
+[All publications]({{ '/publications/' | relative_url }}){: .more}
+
+## Experience
+
+<ul class="career">
+{% for job in site.data.experience %}{% if job.home %}<li><span class="career__org">{{ job.org }}</span><span class="career__role">{{ job.role }}</span><span class="career__dates">{{ job.dates }}</span></li>{% endif %}{% endfor %}
+</ul>
+
+[Full experience and education]({{ '/cv/' | relative_url }}){: .more}

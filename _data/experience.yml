@@ -1,0 +1,97 @@
+# Work experience, newest first. Edit here; the /cv/ page and the home page read this file.
+- org: "Tiposi"
+  place: "Milpitas, California"
+  role: "Machine Learning Engineer"
+  dates: "Jan 2025 – Present"
+  home: true
+  points:
+    - "**Stroke detection from time-series signals.** Developed a transformer-based network in PyTorch that reaches over 85% recall with a false alarm rate (FAR) below 20% on extremely imbalanced clinical patient data."
+    - "**Microwave-to-MRI synthesis.** Engineered a two-stage generative framework that reconstructs MRI images from microwave inputs, improving PSNR by 5–6 dB over baselines and supporting non-invasive medical analysis."
+    - "**MRI auto-labeling.** Built a transformer-based segmentation model, integrated it into a CVAT pipeline and deployed it with Docker, cutting radiologists’ manual labeling work by 50%."
+    - "**Time-series model evaluation.** Integrated 10 state-of-the-art models into one evaluation platform, benchmarked them across data splits and training strategies, and deployed the best as an ONNX model in production with 1–2 s inference latency."
+    - "**3D brain mask generation.** Engineered a model that generates 3D brain masks from time-series signals, achieving 94% Dice and 89% IoU."
+- org: "Portland State University"
+  place: "Portland, Oregon"
+  role: "Associate Scientist"
+  dates: "Apr 2024 – Dec 2024"
+  home: true
+  points:
+    - "Studied how well vision-language models understand artistic images. The work was published at an ICCV 2025 workshop as [WP-CLIP](/publication/2025-wp-clip)."
+- org: "Apple"
+  place: "Cupertino, California"
+  role: "Software Engineering Intern, Video Codec"
+  dates: "Apr 2022 – Jun 2022"
+  home: true
+  points:
+    - "Researched and developed new video coding algorithms."
+    - "Led the prototyping phase, testing several approaches to improving compression and video quality."
+- org: "HP"
+  place: "Spring, Texas"
+  role: "Software Engineering Intern, Machine Learning"
+  dates: "May 2021 – Aug 2021"
+  home: true
+  points:
+    - "Worked on the research and development of a camera-based heart rate monitoring system using computer vision and deep learning."
+    - "Replaced traditional face detection and skin extraction with a lightweight UNet-based face segmentation model, making processing 7× faster than the previous version."
+    - "Designed a network architecture with 60% fewer parameters while maintaining performance, improving the system’s real-time capability."
+- org: "Samsung Research America"
+  place: "Mountain View, California"
+  role: "Software Engineering Intern, Bixby Data Pipeline"
+  dates: "Nov 2019 – Apr 2020"
+  home: true
+  points:
+    - "Designed and implemented a YouTube audio data pipeline in four days, covering collection, keyword chunking and storage for hard negative sample generation."
+    - "Built an end-to-end keyword extraction pipeline that processes millions of audio entries daily and cut processing time by 50%."
+    - "Analyzed bottlenecks in the Kafka-based pipeline framework and documented recommended practices for reliability and scale."
+    - "Maintained the React and Node.js data labeling system used by domain experts."
+- org: "Portland State University"
+  place: "Portland, Oregon"
+  role: "Graduate Student Researcher"
+  dates: "Sep 2016 – Dec 2023"
+  home: true
+  points:
+    - "**Nighttime object detection.** Improved the robustness of deep detectors at night using generative adversarial models and multimodal learning."
+    - "**Model compression.** Developed pruning and knowledge distillation techniques for domain adaptation and for compact, class-specific classifiers."
+    - "**Image deblurring.** Developed GAN-based deblurring approaches that draw on sparse learning."
+    - "**Adversarial robustness.** Developed defenses that make deep convolutional networks more resistant to adversarial attacks."
+    - "**Video as Text.** Designed and built a content-based video processing tool for rapid prototyping of vision applications."
+- org: "Portland State University"
+  place: "Portland, Oregon"
+  role: "Graduate Teaching Assistant"
+  dates: "Mar 2017 – Dec 2023"
+  points:
+    - "Supported courses in artificial intelligence, advanced artificial intelligence, machine learning, deep learning, computer vision, computer graphics, database management and introductory programming."
+    - "Wrote automated grading scripts, prepared answer keys, held office hours, and guided students through term projects and undergraduate honors theses."
+- org: "Individual contractor"
+  place: "Portland, Oregon"
+  role: "Software Engineering Intern"
+  dates: "Sep 2017 – Mar 2018"
+  points:
+    - "Maintained and extended a video highlight generation system in Python and AngularJS, including a flexible parser for different video segment formats."
+    - "Improved how user preferences are computed and deployed the application to Amazon Web Services."
+- org: "Portland State University"
+  place: "Portland, Oregon"
+  role: "Computer Programmer"
+  dates: "Sep 2016 – Nov 2017"
+  points:
+    - "Contributed to VPipe, a multimedia framework for manipulating video as easily as text on Unix and Linux systems."
+    - "Implemented three pipeline components in C/C++ (video encoding and decoding, an OpenCV wrapper and a NetPbm wrapper) and measured their overhead against a naive framework."
+- org: "Fu Jen Catholic University"
+  place: "New Taipei, Taiwan"
+  role: "Research Assistant, Computer Vision Lab"
+  dates: "Aug 2010 – Jul 2012"
+  points:
+    - "Worked with Dr. Liang-Hua Chen on object retrieval, violent scene detection in movies, and human detection in surveillance video."
+    - "Implemented and evaluated feature extraction, edge detection and face detection methods in MATLAB."
+- org: "Fu Jen Catholic University"
+  place: "New Taipei, Taiwan"
+  role: "Teaching Assistant, Discrete Mathematics"
+  dates: "Sep 2010 – Jun 2012"
+  points:
+    - "Graded coursework and held weekly office hours for classes of 70–80 undergraduates."
+- org: "Academia Sinica"
+  place: "Taipei, Taiwan"
+  role: "Graduate Student Researcher, Multimedia Technologies Laboratory"
+  dates: "Sep 2010 – Jun 2012"
+  points:
+    - "Took part in weekly research meetings in the laboratory directed by Dr. Mark Liao and presented research progress."

@@ -1,0 +1,128 @@
+/* ==========================================================================
+   SITE STYLES: overrides on top of the theme
+   ========================================================================== */
+
+@each $w in 400, 500, 600, 700 {
+  @font-face {
+    font-family: "IBM Plex Sans";
+    font-weight: $w;
+    font-style: normal;
+    font-display: swap;
+    src: url("../fonts/ibm-plex-sans-latin-#{$w}-normal.woff2") format("woff2");
+  }
+}
+
+$ink: #17242d;
+$muted: #55646f;
+$rule: #dbe2e6;
+$accent: #12506b;
+$plex: "IBM Plex Sans", $sans-serif;
+
+html { min-height: 100%; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 0;
+  color: $ink;
+  font-family: $plex;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6, p, li, .sidebar li, .sidebar p, .sidebar h3,
+.masthead__inner-wrap, .page__footer-copyright, .author__urls-wrapper, .btn { font-family: $plex !important; }
+
+a, a:visited { color: $accent; }
+a:hover { color: darken($accent, 10%); }
+a:focus-visible, button:focus-visible { outline: 2px solid $accent; outline-offset: 3px; }
+
+.masthead, #main, .page__footer { animation: none; }
+.masthead { border-bottom-color: $rule; }
+.masthead a, .masthead a:visited { color: $ink; }
+.masthead a:hover { color: $accent; }
+.greedy-nav a:before { background: $accent !important; }
+
+#main { width: 100%; flex: 1 0 auto; margin-top: 3em; }
+
+.page__footer {
+  position: static;
+  float: none;
+  margin-top: 4em;
+  background: #f4f7f8;
+  border-top-color: $rule;
+  color: $muted;
+  footer { margin-top: 1.5em; padding-bottom: 1.5em; }
+  a { text-decoration: underline; }
+}
+.page__footer-copyright { font-size: 0.8125em; }
+
+/* sidebar */
+.sidebar {
+  p, li { font-size: 0.875em; }
+  .author__name { font-size: 1.0625em; line-height: 1.3; }
+  .author__bio { color: $muted; line-height: 1.45; }
+  .author__urls a { font-size: 1em; }
+  .author__urls li { white-space: normal; }
+  .author__content:first-child { padding-left: 0; }
+}
+
+/* content column */
+.archive {
+  max-width: 100%;
+  > p, > ul, > section, > .pubs, > h1 { max-width: 46rem; }
+  p, li { font-size: 1em; }
+  h2 {
+    margin: 2.25em 0 0.75em;
+    padding: 0;
+    border: 0;
+    font-size: 1.3125em;
+    line-height: 1.3;
+  }
+  li { margin-bottom: 0.4em; }
+}
+.page__title { margin-bottom: 0.7em; font-size: 2.1em; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
+.archive .lead { font-size: 1.1875em; line-height: 1.5; }
+.more { font-weight: 500; }
+
+/* publications */
+.pub { padding: 1.25em 0; border-top: 1px solid $rule; }
+.pub__title { margin: 0 0 0.3em; font-size: 1.0625em; line-height: 1.35; a { text-decoration: none; &:hover { text-decoration: underline; } } }
+.archive .pub__authors, .archive .pub__venue { margin: 0 0 0.15em; font-size: 0.9375em; color: $muted; strong { color: $ink; font-weight: 600; } }
+.pub__type { margin-left: 0.4em; padding: 0.1em 0.5em; border: 1px solid $rule; border-radius: 3px; font-size: 0.8125em; white-space: nowrap; }
+.pub__summary { margin: 0.6em 0 0.5em; }
+.archive .pub__links { margin: 0; font-size: 0.9375em; a { margin-right: 1.1em; font-weight: 500; } }
+.archive .pubs__year { margin-bottom: 0.6em; }
+.pub-page .pub__links { margin-top: 1em !important; }
+.pub-page__back { margin: 0 0 0.75em; }
+.pub-page .page__title { font-size: 1.75em; }
+
+/* experience */
+.job { padding-bottom: 0.75em; ul { margin-top: 0.6em; } }
+.job + .job { border-top: 1px solid $rule; }
+.archive .job__role { margin: 1.1em 0 0.15em; font-size: 1.1875em; }
+.archive .job__meta { margin: 0; color: $muted; strong { color: $ink; } }
+.job__dates { float: right; font-variant-numeric: tabular-nums; }
+.archive .section { padding-top: 1.25em; border-top: 2px solid $ink; max-width: 46rem; }
+
+.archive .career {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+  li { display: grid; grid-template-columns: 14rem 1fr auto; gap: 0 1.25rem; margin: 0; padding: 0.6em 0; border-top: 1px solid $rule; }
+}
+.career__org { font-weight: 600; }
+.career__dates { color: $muted; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 700px) {
+  #main { margin-top: 1.75em; }
+  .page__title { font-size: 1.7em; }
+  .job__dates { float: none; display: block; }
+  .archive .career li { grid-template-columns: 1fr; }
+}
+
+@media print {
+  .masthead, .sidebar, .page__footer { display: none; }
+  .job, .pub { page-break-inside: avoid; }
+}

@@ -1,22 +1,6 @@
-# main links links
+# Main menu links
 main:
+  - title: "Experience"
+    url: /cv/
   - title: "Publications"
     url: /publications/
-
-  #- title: "Talks"
-  #  url: /talks/    
-
-  #- title: "Teaching/Graduate Teaching Assistant"
-  #  url: /teaching/    
-    
-  #- title: "Portfolio"
-  #  url: /portfolio/
-        
-  #- title: "Blog Posts"
-  #  url: /year-archive/
-    
-  - title: "Curriculum Vitae"
-    url: /cv/
-    
-  #- title: "Guide"
-  #  url: /markdown/

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div id="main" role="main">
+  {% include sidebar.html %}
+  <article class="archive pub-page">
+    <p class="pub-page__back"><a href="{{ '/publications/' | relative_url }}">Publications</a></p>
+    <h1 class="page__title">{{ page.title }}</h1>
+    <p class="pub__authors">{{ page.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if page.note %} <span class="pub__note">({{ page.note }})</span>{% endif %}</p>
+    <p class="pub__venue">{{ page.venue }}, {{ page.date | date: "%Y" }}{% if page.pages %}, pp. {{ page.pages }}{% endif %} <span class="pub__type">{{ page.pub_type }}</span></p>
+    {% if page.links %}<p class="pub__links">{% for l in page.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+    <h2>Summary</h2>
+    <p>{{ page.excerpt | strip_html }}</p>
+    {% assign abs = content | strip %}{% if abs != "" %}<h2>Abstract</h2>
+    {{ content }}{% endif %}
+  </article>
+</div>

@@ -1,0 +1,7 @@
+{% assign p = include.post %}<article class="pub">
+<h3 class="pub__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+<p class="pub__authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.note %} <span class="pub__note">({{ p.note }})</span>{% endif %}</p>
+<p class="pub__venue">{{ p.venue }}, {{ p.date | date: "%Y" }}{% if p.pub_type != "Conference" %} <span class="pub__type">{{ p.pub_type }}</span>{% endif %}</p>
+<p class="pub__summary">{{ p.excerpt | strip_html }}</p>
+{% if p.links %}<p class="pub__links">{% for l in p.links %}<a href="{{ l.url }}" aria-label="{{ l.label }}: {{ p.title | escape }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+</article>
