@@ -10,6 +10,7 @@ Personal site of Li-Yun (James) Wang, PhD, served by GitHub Pages at <https://li
 | Home page text | `_pages/about.md` |
 | Work experience | `_data/experience.yml` (used by both the home and Experience pages) |
 | Education, skills, honors | `_pages/cv.md` |
+| Resume | replace `files/Li-Yun-Wang-Resume.pdf`, keeping the name |
 | Publications | one file per paper in `_publications/` |
 | Colors, type, spacing | `_sass/_custom.scss` |
 

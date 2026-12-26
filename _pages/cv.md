@@ -8,6 +8,8 @@ redirect_from:
   - /resume
 ---
 
+[Download my resume (PDF)]({{ site.author.resume | relative_url }}){: .more}
+
 {% for job in site.data.experience %}
 <section class="job">
   <h2 class="job__role">{{ job.role }}</h2>
